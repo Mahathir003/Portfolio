@@ -5,6 +5,7 @@
 **A classy, monochrome editorial developer portfolio built with pure HTML, CSS, and JavaScript — zero frameworks, zero build step.**
 
 <p>
+  <a href="https://mahathir003.github.io/Portfolio/"><strong>Live Site</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/Mahathir003"><strong>GitHub</strong></a> &nbsp;·&nbsp;
   <a href="mailto:mahathirmahi03@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
   <a href="https://api.whatsapp.com/send?phone=8801779326282"><strong>WhatsApp</strong></a>
@@ -64,7 +65,6 @@ A minimalist black-and-white portfolio website for **Mahathir Mahmud Mahi** (`Ma
 ## Featured Assets
 
 All media assets are hosted externally via direct **ImgBB** URLs, keeping this repository ultra-lightweight with no local `images/` directory needed:
-
 
 - **GreenLoop Services:** `https://i.ibb.co/C5FmGcgW/greenloop-services.jpg`
 - **SalonBook Services:** `https://i.ibb.co/rR3KWwhs/salonbook-services.jpg`
