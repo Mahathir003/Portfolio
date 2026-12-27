@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="en" data-theme="noir">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahathir Mahmud Mahi — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Monochrome editorial portfolio of Mahathir Mahmud Mahi — CSE undergrad at IUB and full-stack developer building modern web applications."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080808'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f2ee' font-family='Georgia,serif' font-size='38'%3EM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Subtle analog film grain overlay matching the monochrome portrait -->
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-nav">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-name"
+            >Mahathir<span class="brand-dot">.</span></span
+          >
+          <span class="brand-year">/ 2026</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#work" class="ed-link">Work</a>
+          <a href="#archive" class="ed-link">Archive</a>
+          <a href="#craft" class="ed-link">Stack</a>
+          <a href="#about" class="ed-link">About</a>
+          <a href="#contact" class="ed-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="btn-outline theme-btn"
+            aria-label="Toggle monochrome theme"
+          >
+            <span class="theme-dot"></span>
+            <span id="theme-label">Ivory</span>
+          </button>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="btn-outline menu-btn"
+            aria-label="Open menu"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.3"
+            >
+              <line x1="2" y1="5" x2="14" y2="5" />
+              <line x1="2" y1="11" x2="14" y2="11" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <a href="#work" class="mobile-nav-link">Work</a>
+        <a href="#archive" class="mobile-nav-link">Archive</a>
+        <a href="#craft" class="mobile-nav-link">Stack</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section with Left-Fading Portrait -->
+      <section class="hero">
+        <!-- Desktop full-bleed portrait fading into the left copy -->
+        <div class="hero-portrait-desktop" aria-hidden="true">
+          <img
+            src="https://i.ibb.co/cXCtp9Bw/portrait.jpg"
+            alt=""
+            class="hero-portrait-img"
+          />
+          <div class="hero-fade-x"></div>
+          <div class="hero-fade-y"></div>
+          <span class="hero-plate-note">35MM · MONOCHROME · BD</span>
+        </div>
+
+        <!-- Mobile portrait fading downward into headline -->
+        <div class="hero-portrait-mobile" aria-hidden="true">
+          <img
+            src="https://i.ibb.co/cXCtp9Bw/portrait.jpg"
+            alt="Monochrome portrait of Mahathir Mahmud Mahi"
+            class="hero-portrait-img"
+          />
+          <div class="hero-mobile-fade"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-topbar">
+            <div class="availability">
+              <span class="pulse-dot"></span>
+              <span>Available for Internships &amp; Full-Stack Roles</span>
+            </div>
+            <div class="hero-meta">
+              <span>IUB · CSE Undergrad</span>
+              <span id="dhaka-clock" class="tabular">BD · --:--:-- BST</span>
+            </div>
+          </div>
+
+          <div class="hero-copy">
+            <div class="hero-mobile-meta">
+              <span class="availability"
+                ><span class="pulse-dot"></span>Available for Work</span
+              >
+              <span id="dhaka-clock-mobile" class="tabular">BD · BST</span>
+            </div>
+
+            <p class="eyebrow">Portfolio — Vol. 01 · Bangladesh</p>
+
+            <h1 class="hero-title">
+              Mahathir<br />
+              Mahmud <span class="italic muted">Mahi</span>
+            </h1>
+
+            <p class="hero-desc">
+              Full-stack developer &amp; CSE undergraduate building modern web
+              applications—from
+              <strong>Express &amp; MongoDB</strong> backends to responsive
+              <strong>Next.js</strong>
+              interfaces, Stripe payments, and AI-powered tools.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#work" class="btn-primary">
+                <span>Selected Work</span>
+                <svg
+                  width="13"
+                  height="13"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path d="M2 7h10M8 3l4 4-4 4" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn-outline">Get in Touch</a>
+            </div>
+
+            <div class="hero-socials">
+              <a
+                href="https://github.com/Mahathir003"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                class="ed-link"
+                >GitHub ↗</a
+              >
+              <a href="mailto:mahathirmahi03@gmail.com" class="ed-link"
+                >Email ↗</a
+              >
+              <a
+                href="https://api.whatsapp.com/send?phone=8801779326282"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                class="ed-link"
+                >WhatsApp ↗</a
+              >
+              <a
+                href="https://www.facebook.com/share/1A8WVhSu3U/"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                class="ed-link"
+                >Facebook ↗</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Metrics Strip -->
+      <section class="container">
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <div class="metric-value">12</div>
+            <div class="metric-label">Public Repos</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">03</div>
+            <div class="metric-label">Flagship Platforms</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">06</div>
+            <div class="metric-label">Live Web Apps</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">
+              100<span class="metric-unit">%</span>
+            </div>
+            <div class="metric-label">TypeScript Focus</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quiet Monochrome Marquee -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Next.js &amp; React 19</span><span class="sep">✦</span>
+          <span>TypeScript</span><span class="sep">✦</span>
+          <span>Express.js &amp; REST APIs</span><span class="sep">✦</span>
+          <span>MongoDB &amp; Mongoose</span><span class="sep">✦</span>
+          <span>Better Auth &amp; Google OAuth</span><span class="sep">✦</span>
+          <span>Stripe Checkout &amp; Webhooks</span><span class="sep">✦</span>
+          <span>Gemini AI</span><span class="sep">✦</span>
+          <span>Cloudinary &amp; ImgBB</span><span class="sep">✦</span>
+          <span>Next.js &amp; React 19</span><span class="sep">✦</span>
+          <span>TypeScript</span><span class="sep">✦</span>
+          <span>Express.js &amp; REST APIs</span><span class="sep">✦</span>
+          <span>MongoDB &amp; Mongoose</span><span class="sep">✦</span>
+          <span>Better Auth &amp; Google OAuth</span><span class="sep">✦</span>
+          <span>Stripe Checkout &amp; Webhooks</span><span class="sep">✦</span>
+          <span>Gemini AI</span><span class="sep">✦</span>
+          <span>Cloudinary &amp; ImgBB</span><span class="sep">✦</span>
+        </div>
+      </div>
+
+      <!-- Selected Work -->
+      <section id="work" class="container section">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Index 02 — Selected Work</p>
+            <h2 class="section-title">
+              Flagship <span class="italic muted">Systems</span>
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" data-filter="all" class="filter-btn active">
+              All (03)
+            </button>
+            <button type="button" data-filter="payments" class="filter-btn">
+              Payments (02)
+            </button>
+            <button type="button" data-filter="ai" class="filter-btn">
+              AI (01)
+            </button>
+            <button type="button" data-filter="media" class="filter-btn">
+              Media (03)
+            </button>
+            <button type="button" data-filter="security" class="filter-btn">
+              Auth &amp; Security (03)
+            </button>
+          </div>
+        </div>
+
+        <div id="flagship-list" class="project-list">
+          <!-- 01: GreenLoop -->
+          <article
+            class="project-row reveal"
+            data-tags="all payments ai media security"
+          >
+            <div class="project-media">
+              <div class="shot-frame">
+                <div class="shot-aspect">
+                  <img
+                    src="https://i.ibb.co/C5FmGcgW/greenloop-services.jpg"
+                    alt="GreenLoop Smart Waste Collection Services screenshot with Eco AI assistant"
+                    class="shot-img shot-top is-active"
+                  />
+                </div>
+              </div>
+              <div class="shot-caption-row">
+                <span class="shot-tab active">01 / Services &amp; Eco AI</span>
+                <span class="shot-hint">Hover for color</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>01 / Waste Collection &amp; Recycling Platform</span>
+                <span>Dec 2026</span>
+              </div>
+              <h3 class="project-title">
+                Green<span class="italic muted">Loop</span>
+              </h3>
+              <p class="project-desc">
+                Smart waste collection platform connecting
+                <strong>Customer, Operator, and Admin</strong> roles—with pickup
+                scheduling, recycling center tracking, Cloudinary image uploads,
+                Stripe Checkout, notifications, and a Gemini AI assistant
+                grounded on active MongoDB waste categories.
+              </p>
+              <div class="tag-list">
+                <span>Next.js 15</span>
+                <span>Express 4</span>
+                <span>Mongoose</span>
+                <span>Better Auth</span>
+                <span>Stripe</span>
+                <span>Cloudinary</span>
+                <span>Gemini AI</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  data-case="greenloop"
+                  class="btn-primary btn-sm"
+                >
+                  Case Study →
+                </button>
+                <a
+                  href="https://greenloop-client.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link ed-link"
+                  >Live Demo ↗</a
+                >
+                <a
+                  href="https://github.com/Mahathir003/Greenloop-client"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link muted ed-link"
+                  >Client</a
+                >
+                <a
+                  href="https://github.com/Mahathir003/Greenloop-server"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link muted ed-link"
+                  >Server</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: SalonBook -->
+          <article
+            class="project-row reverse reveal"
+            data-tags="all payments media security"
+          >
+            <div class="project-media">
+              <div class="shot-frame">
+                <div class="shot-aspect">
+                  <img
+                    src="https://i.ibb.co/rR3KWwhs/salonbook-services.jpg"
+                    alt="SalonBook Services Catalog screenshot"
+                    class="shot-img shot-top is-active"
+                    data-shot-group="salonbook"
+                    data-shot-index="0"
+                  />
+                  <img
+                    src="https://i.ibb.co/chtxhnsF/salonbook-admin.jpg"
+                    alt="SalonBook Admin Overview dashboard screenshot"
+                    class="shot-img shot-top"
+                    data-shot-group="salonbook"
+                    data-shot-index="1"
+                  />
+                </div>
+              </div>
+              <div class="shot-caption-row">
+                <div class="shot-tabs">
+                  <button
+                    type="button"
+                    class="shot-tab active"
+                    data-swap-group="salonbook"
+                    data-swap-index="0"
+                  >
+                    01 / Services Catalog
+                  </button>
+                  <button
+                    type="button"
+                    class="shot-tab"
+                    data-swap-group="salonbook"
+                    data-swap-index="1"
+                  >
+                    02 / Admin Overview
+                  </button>
+                </div>
+                <span class="shot-hint">Hover for color</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>02 / Salon Appointment Booking Platform</span>
+                <span>Dec 2026</span>
+              </div>
+              <h3 class="project-title">
+                Salon<span class="italic muted">Book</span>
+              </h3>
+              <p class="project-desc">
+                Full-stack booking platform with conflict-free appointment slots
+                enforced by MongoDB unique partial indexes, role-based customer
+                &amp; admin dashboards, ImgBB image uploads, signature-verified
+                <strong>Stripe Checkout webhooks</strong> with atomic
+                transaction upserts, and a safe one-click Demo Customer mode.
+              </p>
+              <div class="tag-list">
+                <span>Next.js 16</span>
+                <span>React 19</span>
+                <span>Express 4</span>
+                <span>Mongoose</span>
+                <span>Better Auth</span>
+                <span>Stripe Webhooks</span>
+                <span>ImgBB</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  data-case="salonbook"
+                  class="btn-primary btn-sm"
+                >
+                  Case Study →
+                </button>
+                <a
+                  href="https://salonbook-client-mauve.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link ed-link"
+                  >Live Demo ↗</a
+                >
+                <a
+                  href="https://github.com/Mahathir003/salonbook-client"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link muted ed-link"
+                  >Client</a
+                >
+                <a
+                  href="https://github.com/Mahathir003/salonbook-server"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link muted ed-link"
+                  >Server</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: StudioSpace (NO AI, NO Payments) -->
+          <article class="project-row reveal" data-tags="all media security">
+            <div class="project-media">
+              <div class="shot-frame">
+                <div class="shot-aspect">
+                  <img
+                    src="https://i.ibb.co/Jj9W5RQq/studiospace-hero.jpg"
+                    alt="StudioSpace dark monochrome hero screenshot"
+                    class="shot-img is-active"
+                    data-shot-group="studiospace"
+                    data-shot-index="0"
+                  />
+                  <img
+                    src="https://i.ibb.co/fz40JzTr/studiospace-explore.jpg"
+                    alt="StudioSpace Explore Creative Studios screenshot"
+                    class="shot-img shot-top"
+                    data-shot-group="studiospace"
+                    data-shot-index="1"
+                  />
+                </div>
+              </div>
+              <div class="shot-caption-row">
+                <div class="shot-tabs">
+                  <button
+                    type="button"
+                    class="shot-tab active"
+                    data-swap-group="studiospace"
+                    data-swap-index="0"
+                  >
+                    01 / Hero View
+                  </button>
+                  <button
+                    type="button"
+                    class="shot-tab"
+                    data-swap-group="studiospace"
+                    data-swap-index="1"
+                  >
+                    02 / Explore Studios
+                  </button>
+                </div>
+                <span class="shot-hint">Hover for color</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>03 / Creative Studio Marketplace</span>
+                <span>Dec 2026</span>
+              </div>
+              <h3 class="project-title">
+                Studio<span class="italic muted">Space</span>
+              </h3>
+              <p class="project-desc">
+                Peer-to-peer marketplace for photography lofts, sound stages,
+                podcast rooms, and workshops. Every account can both book and
+                host spaces—backed by a hardened
+                <strong>Express 5 + TypeScript 6</strong> API on native MongoDB,
+                first-party Next.js OAuth proxy cookies, strict owner-only
+                guards, ImgBB uploads, and server-side hourly pricing.
+              </p>
+              <div class="tag-list">
+                <span>Next.js 16</span>
+                <span>shadcn/ui</span>
+                <span>Express 5</span>
+                <span>TypeScript 6</span>
+                <span>MongoDB</span>
+                <span>Better Auth</span>
+                <span>ImgBB</span>
+              </div>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  data-case="studiospace"
+                  class="btn-primary btn-sm"
+                >
+                  Case Study →
+                </button>
+                <a
+                  href="https://studiospace-client-blush.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link ed-link"
+                  >Live Demo ↗</a
+                >
+                <a
+                  href="https://github.com/Mahathir003/studiospace-client"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link muted ed-link"
+                  >Client</a
+                >
+                <a
+                  href="https://github.com/Mahathir003/studiospace-server"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerpolicy="no-referrer"
+                  class="action-link muted ed-link"
+                  >Server</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Selected Archive -->
+      <section id="archive" class="container section-bottom">
+        <div class="section-head compact reveal">
+          <div>
+            <p class="eyebrow">Index 03 — Additional Builds</p>
+            <h2 class="section-title sm">
+              Selected <span class="italic muted">Archive</span>
+            </h2>
+          </div>
+          <a
+            href="https://github.com/Mahathir003?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="archive-all ed-link"
+          >
+            All 12 Repositories ↗
+          </a>
+        </div>
+
+        <div class="archive-list reveal">
+          <a
+            href="https://healthycise.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="archive-row"
+          >
+            <span class="archive-num tabular">04</span>
+            <span class="archive-name">Healthycise</span>
+            <span class="archive-desc"
+              >AI-driven fitness &amp; nutrition tracker with workout planning
+              and gram-precise calorie tracking.</span
+            >
+            <span class="archive-date">Next.js · Oct 2026</span>
+            <span class="archive-cta">Live ↗</span>
+          </a>
+
+          <a
+            href="https://bazardor-iota.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="archive-row"
+          >
+            <span class="archive-num tabular">05</span>
+            <span class="archive-name">Bazardor</span>
+            <span class="archive-desc"
+              >Daily commodity &amp; grocery price tracker for Bangladesh with
+              regional comparisons &amp; BetterAuth.</span
+            >
+            <span class="archive-date">Next.js 16 · Oct 2026</span>
+            <span class="archive-cta">Live ↗</span>
+          </a>
+
+          <a
+            href="https://mahathir003.github.io/DEVstack/"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="archive-row"
+          >
+            <span class="archive-num tabular">06</span>
+            <span class="archive-name">DEVstack</span>
+            <span class="archive-desc"
+              >Interactive React web app for browsing developer tools, comparing
+              specs &amp; assembling stacks.</span
+            >
+            <span class="archive-date">React · Sep 2026</span>
+            <span class="archive-cta">Live ↗</span>
+          </a>
+
+          <a
+            href="https://github.com/Mahathir003/CV_Generator"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="archive-row"
+          >
+            <span class="archive-num tabular">07</span>
+            <span class="archive-name">CV Generator</span>
+            <span class="archive-desc"
+              >Browser-based resume and CV builder crafted with vanilla
+              JavaScript, HTML5, and CSS3.</span
+            >
+            <span class="archive-date">JS / Web · Jul 2026</span>
+            <span class="archive-cta">Code ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Tools & Craft (Verified GitHub Stack Only) -->
+      <section id="craft" class="band-elev">
+        <div class="container section">
+          <div class="section-head compact reveal">
+            <div>
+              <p class="eyebrow">Index 04 — Verified Stack</p>
+              <h2 class="section-title sm">
+                Tools &amp; <span class="italic muted">Craft</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="craft-grid reveal">
+            <div class="craft-col">
+              <div class="craft-heading">01 / Frontend</div>
+              <ul class="craft-list">
+                <li><span>Next.js</span><span class="ver">15–16</span></li>
+                <li><span>React</span><span class="ver">19</span></li>
+                <li><span>TypeScript</span><span class="ver">5–6</span></li>
+                <li><span>Tailwind CSS</span><span class="ver">v4</span></li>
+                <li><span>shadcn/ui &amp; Radix UI</span></li>
+                <li><span>Framer Motion</span></li>
+                <li><span>Recharts</span></li>
+                <li><span>DaisyUI</span></li>
+              </ul>
+            </div>
+
+            <div class="craft-col">
+              <div class="craft-heading">02 / Backend</div>
+              <ul class="craft-list">
+                <li><span>Node.js</span></li>
+                <li><span>Express.js</span><span class="ver">4–5</span></li>
+                <li><span>REST APIs</span></li>
+                <li><span>Zod</span></li>
+                <li><span>Multer</span></li>
+                <li><span>Axios</span></li>
+                <li><span>Java</span></li>
+              </ul>
+            </div>
+
+            <div class="craft-col">
+              <div class="craft-heading">03 / Database &amp; Auth</div>
+              <ul class="craft-list">
+                <li><span>MongoDB</span></li>
+                <li><span>Mongoose</span><span class="ver">v8</span></li>
+                <li><span>Better Auth</span></li>
+                <li><span>Google OAuth</span></li>
+                <li><span>JWT</span></li>
+                <li><span>CORS</span></li>
+              </ul>
+            </div>
+
+            <div class="craft-col">
+              <div class="craft-heading">04 / Payments, AI &amp; Cloud</div>
+              <ul class="craft-list">
+                <li><span>Stripe</span><span class="ver">Checkout</span></li>
+                <li><span>Gemini AI</span></li>
+                <li><span>Cloudinary</span></li>
+                <li><span>ImgBB</span></li>
+                <li><span>Vercel</span></li>
+                <li><span>Git &amp; GitHub</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About & Journey -->
+      <section id="about" class="container section">
+        <div class="about-grid reveal">
+          <div class="about-copy">
+            <p class="eyebrow">Index 05 — About</p>
+            <blockquote class="pull-quote">
+              “Software should feel
+              <span class="italic muted">effortless</span> on the surface and
+              <span class="italic muted">uncompromising</span> underneath.”
+            </blockquote>
+            <p>
+              I’m <strong>Mahathir Mahmud Mahi</strong>, a Computer Science
+              &amp; Engineering undergraduate at <strong>IUB</strong> based in
+              Bangladesh. I focus on turning real-world workflows—bookings,
+              marketplaces, local price tracking, and recycling logistics—into
+              clean, deployed, full-stack software.
+            </p>
+            <p>
+              I care deeply about the details that make production apps
+              reliable: first-party OAuth cookies, server-verified pricing,
+              Stripe webhook verification, and restrained monochrome interfaces
+              that respect the user’s attention.
+            </p>
+          </div>
+
+          <div class="timeline-wrap">
+            <div class="timeline-heading">
+              Selected Build Log — 2025 to 2026
+            </div>
+            <ol class="timeline">
+              <li>
+                <span class="timeline-date tabular">Dec 2026</span>
+                <div>
+                  <div class="timeline-title">
+                    GreenLoop, SalonBook &amp; StudioSpace
+                  </div>
+                  <p>
+                    Shipped three complete decoupled Next.js + Express/MongoDB
+                    platforms with Better Auth proxies, Stripe Checkout
+                    webhooks, Cloudinary/ImgBB uploads, and Gemini AI in
+                    GreenLoop.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-date tabular">Oct 2026</span>
+                <div>
+                  <div class="timeline-title">Bazardor &amp; Healthycise</div>
+                  <p>
+                    Built a regional Bangladesh grocery price tracker with
+                    BetterAuth and an AI-driven workout &amp; nutrition tracking
+                    platform using Next.js App Router.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-date tabular">Jul–Sep 2026</span>
+                <div>
+                  <div class="timeline-title">
+                    DEVstack, CV Generator &amp; Web Foundations
+                  </div>
+                  <p>
+                    Progressed from responsive HTML/CSS/JS utilities into
+                    interactive React + Vite + Tailwind applications deployed on
+                    GitHub Pages.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-date tabular">Feb 2025</span>
+                <div>
+                  <div class="timeline-title">First Public Repository</div>
+                  <p>
+                    Started publishing coursework and core Java programming
+                    projects on GitHub (<code>Mahathir003</code>).
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Footer -->
+      <section id="contact" class="band-elev contact-band">
+        <div class="container contact-inner reveal">
+          <p class="eyebrow">Index 06 — Contact</p>
+          <h2 class="contact-title">
+            Let’s build something <span class="italic muted">timeless.</span>
+          </h2>
+          <p class="contact-desc">
+            Open to full-stack engineering internships, freelance web builds,
+            and thoughtful collaborations. Reach out directly—I reply promptly.
+          </p>
+
+          <div class="contact-ctas">
+            <a href="mailto:mahathirmahi03@gmail.com" class="btn-primary"
+              >mahathirmahi03@gmail.com ↗</a
+            >
+            <button id="copy-email-btn" type="button" class="btn-outline">
+              Copy Email
+            </button>
+            <a
+              href="https://api.whatsapp.com/send?phone=8801779326282"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="btn-outline"
+              >WhatsApp ↗</a
+            >
+          </div>
+
+          <div class="contact-secondary">
+            <span class="secondary-label">Direct / Social</span>
+            <a
+              href="https://www.facebook.com/share/1A8WVhSu3U/"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="ed-link"
+              >Facebook ↗</a
+            >
+            <a
+              href="https://www.messenger.com/t/mahathir.mahi.03"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="ed-link"
+              >Messenger ↗</a
+            >
+            <a
+              href="https://www.instagram.com/mahathir_2306/"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="ed-link"
+              >Instagram ↗</a
+            >
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="container footer-inner">
+            <div>© 2026 Mahathir Mahmud Mahi · Crafted in Monochrome</div>
+            <div class="footer-links">
+              <a
+                href="https://github.com/Mahathir003"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                >GitHub</a
+              >
+              <a
+                href="https://api.whatsapp.com/send?phone=8801779326282"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                >WhatsApp</a
+              >
+              <a
+                href="https://www.facebook.com/share/1A8WVhSu3U/"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                >Facebook</a
+              >
+              <a href="#top">Back to top ↑</a>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <!-- Case Study Modal -->
+    <div
+      id="case-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="case-title"
+    >
+      <div class="modal-panel">
+        <div class="modal-head">
+          <div>
+            <p id="case-eyebrow" class="eyebrow small"></p>
+            <h3 id="case-title" class="modal-title"></h3>
+          </div>
+          <button
+            id="case-close"
+            type="button"
+            class="btn-outline modal-close"
+            aria-label="Close case study"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div id="case-gallery" class="modal-gallery hidden"></div>
+          <p id="case-summary" class="modal-summary"></p>
+
+          <div>
+            <div class="modal-label">Architecture &amp; Highlights</div>
+            <ul id="case-highlights" class="modal-highlights"></ul>
+          </div>
+
+          <div>
+            <div class="modal-label">API / Data Surface</div>
+            <div id="case-api" class="modal-api"></div>
+          </div>
+
+          <div id="case-stack" class="tag-list"></div>
+        </div>
+
+        <div id="case-links" class="modal-footer"></div>
+      </div>
+    </div>
+
+    <!-- Copy Toast -->
+    <div id="toast" class="toast">Email copied to clipboard</div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
