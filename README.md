@@ -65,7 +65,7 @@ A minimalist black-and-white portfolio website for **Mahathir Mahmud Mahi** (`Ma
 
 All media assets are hosted externally via direct **ImgBB** URLs, keeping this repository ultra-lightweight with no local `images/` directory needed:
 
-- **Portrait:** `https://i.ibb.co/cXCtp9Bw/portrait.jpg`
+- **Portrait:** `https://i.ibb.co/BHQgPzM9/portrait.jpg`
 - **GreenLoop Services:** `https://i.ibb.co/C5FmGcgW/greenloop-services.jpg`
 - **SalonBook Services:** `https://i.ibb.co/rR3KWwhs/salonbook-services.jpg`
 - **SalonBook Admin:** `https://i.ibb.co/chtxhnsF/salonbook-admin.jpg`
