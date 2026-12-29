@@ -7,7 +7,8 @@
 <p>
   <a href="https://mahathir003.github.io/Portfolio/"><strong>Live Site</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/Mahathir003"><strong>GitHub</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:mahathirmahi03@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mahathirmahmudmahi/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:mahathirmahi03@gmail.com"><strong>Gmail</strong></a> &nbsp;·&nbsp;
   <a href="https://api.whatsapp.com/send?phone=8801779326282"><strong>WhatsApp</strong></a>
 </p>
 
@@ -25,7 +26,7 @@
 
 ## Overview
 
-A minimalist black-and-white portfolio website for **Mahathir Mahmud Mahi** (`Mahathir003`) — CSE undergraduate at **IUB** and full-stack developer based in Bangladesh. Inspired by editorial print and 35mm monochrome photography, it ships as three clean static files with images served permanently from ImgBB.
+A minimalist black-and-white portfolio website for **Mahathir Mahmud Mahi** (`Mahathir003`) — **Musafir Tech**, CSE undergraduate at **IUB**, and full-stack developer based in Bangladesh. Inspired by editorial print and 35mm monochrome photography, it ships as three clean static files with images served permanently from ImgBB.
 
 ---
 
@@ -117,15 +118,14 @@ Because this is a pure static site, it deploys in seconds with zero configuratio
 
 ## Contact
 
-- **Email:** [mahathirmahi03@gmail.com](mailto:mahathirmahi03@gmail.com)
-- **GitHub:** [github.com/Mahathir003](https://github.com/Mahathir003)
+- **Gmail:** [mahathirmahi03@gmail.com](mailto:mahathirmahi03@gmail.com)
+- **LinkedIn:** [linkedin.com/in/mahathirmahmudmahi](https://www.linkedin.com/in/mahathirmahmudmahi/)
 - **WhatsApp:** [Chat on WhatsApp](https://api.whatsapp.com/send?phone=8801779326282)
-- **Facebook:** [Profile](https://www.facebook.com/share/1A8WVhSu3U/)
-- **Messenger:** [Message](https://www.messenger.com/t/mahathir.mahi.03)
-- **Instagram:** [@mahathir_2306](https://www.instagram.com/mahathir_2306/)
+- **GitHub:** [github.com/Mahathir003](https://github.com/Mahathir003)
+- **Company:** Musafir Tech *(website link coming soon)*
 
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/Mahathir003">Mahathir Mahmud Mahi</a> · Crafted in Monochrome</sub>
+  <sub>Built by <a href="https://github.com/Mahathir003">Mahathir Mahmud Mahi</a> · Musafir Tech</sub>
 </div>
